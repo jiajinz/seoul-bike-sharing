@@ -20,3 +20,7 @@ Includes interactive charts, KPIs, filtering, and machine learning predictions (
 - **Caching** for faster KPI & chart responses
 - **Test coverage** for API endpoints
 - **CI-ready** with GitHub Actions
+
+## License
+
+Original work in this repository is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Underlying datasets and other third-party materials remain subject to their respective terms and rights.
